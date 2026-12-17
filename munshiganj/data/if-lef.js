@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lef"]={"lefat":[635310],"lefond":[765743]};

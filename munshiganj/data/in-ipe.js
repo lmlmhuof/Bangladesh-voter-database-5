@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipe"]={"ipel":[232796],"ipeyar":[1429200]};

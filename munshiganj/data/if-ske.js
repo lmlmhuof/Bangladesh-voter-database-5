@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ske"]={"sken":[560588,481053]};

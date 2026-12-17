@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iur"]={"iurupa":[177118],"iura":[489427,446492],"iureka":[761555],"iuri":[1020128],"iuropa":[1048092]};

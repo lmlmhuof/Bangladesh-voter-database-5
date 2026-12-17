@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:keo"]={"keoyaj":[647345,5027,34,1,362,380,80],"keoyamodin":[1425241]};

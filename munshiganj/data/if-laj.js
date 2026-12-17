@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:laj"]={"lajimodin":[14547],"lajimudin":[340590],"lajuk":[458173,5516],"lajij":[951028],"lajim":[1124419],"lajak":[1142195],"laj":[1183926],"lajur":[1390841]};

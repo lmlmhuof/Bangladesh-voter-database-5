@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dek"]={"dekendr":[100890],"deku":[518076,35400,854217]};

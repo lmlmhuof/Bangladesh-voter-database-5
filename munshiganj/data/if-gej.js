@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gej"]={"gejudin":[40479,494600,77092],"geji":[343073],"gejodin":[394739,57645,584961,209826],"gej":[831971]};

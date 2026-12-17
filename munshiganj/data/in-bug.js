@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bug"]={"bugodadi":[1002460],"bugodad":[1030800],"bugoli":[1071571]};

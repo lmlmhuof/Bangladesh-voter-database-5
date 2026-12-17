@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pao"]={"paotari":[131779],"paosar":[178347],"paosondr":[1184764]};

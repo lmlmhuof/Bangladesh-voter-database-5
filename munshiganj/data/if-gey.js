@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gey"]={"geyas":[15220,45923,1044203,54384],"geyasodin":[62358],"geyen":[63972]};

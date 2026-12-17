@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seo"]={"seoyejudin":[594308],"seo":[1176632]};

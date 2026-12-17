@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ita"]={"itasa":[5908],"ita":[211975],"itana":[465535],"itara":[1017893]};

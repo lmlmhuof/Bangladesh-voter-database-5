@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opa"]={"opali":[143522]};

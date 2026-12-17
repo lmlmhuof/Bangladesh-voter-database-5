@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hin"]={"hind":[406390],"hindr":[888033],"hindi":[959996,1129],"hinot":[1080979],"hingul":[1232873]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emb"]={"embor":[971920,99,95]};

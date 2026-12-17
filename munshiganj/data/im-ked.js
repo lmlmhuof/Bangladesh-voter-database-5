@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ked"]={"kedomot":[542637,34,130,50],"kedaja":[835509],"kedeja":[855729,169917,48548]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:the"]={"thenu":[596885,468116],"theta":[768615]};

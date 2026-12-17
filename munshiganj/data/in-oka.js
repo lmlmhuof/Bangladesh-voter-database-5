@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oka"]={"okal":[31501,255310,376998],"okaludin":[800984,399256]};

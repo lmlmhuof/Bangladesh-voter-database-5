@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seg"]={"segantor":[209925],"segu":[358932,790988,157833],"segul":[1352723]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:otr"]={"otriab":[701322],"otrik":[1197134,5,107]};

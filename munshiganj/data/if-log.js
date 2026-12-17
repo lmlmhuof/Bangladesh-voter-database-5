@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:log"]={"logu":[430842,1001578],"log":[497888],"logi":[1001828],"logind":[1173693],"loga":[1299923]};

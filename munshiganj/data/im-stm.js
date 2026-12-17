@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:stm"]={"stmeher":[605466,477656,55012,33253,9132,15333]};

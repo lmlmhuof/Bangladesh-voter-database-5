@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lan"]={"lanu":[96625],"lantu":[442457,156678],"landu":[1056334]};

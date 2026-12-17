@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lau"]={"laulu":[100795],"lauju":[225585,609160],"lau":[1061831,11626]};

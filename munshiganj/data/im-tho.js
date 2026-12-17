@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tho"]={"thobuna":[173880],"thondu":[520760],"thorosed":[567394],"thole":[1029561,4,4],"thoriya":[1090984],"thodeja":[1098695]};

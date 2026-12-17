@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bup"]={"bupal":[291970],"bupoti":[347246,443313,208777],"bupes":[727288]};

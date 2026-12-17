@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:feg"]={"feguna":[62815,1271903]};

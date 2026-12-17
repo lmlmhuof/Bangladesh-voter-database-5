@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aor"]={"aorong":[233472,718787,18800,404748],"aoratun":[295205],"aorangojeb":[642248,25836],"aorongojib":[642568,722574],"aorongojeb":[646738,369141,57804,226931]};

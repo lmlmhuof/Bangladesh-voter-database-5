@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:deu"]={"deun":[64695],"deuyan":[374401,534305]};

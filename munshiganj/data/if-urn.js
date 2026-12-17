@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urn"]={"urni":[1033618]};

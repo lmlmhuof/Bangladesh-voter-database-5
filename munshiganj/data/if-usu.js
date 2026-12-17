@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usu"]={"usumodin":[401911,516324],"usub":[552233,120238],"usumodi":[881380],"usurt":[925082]};

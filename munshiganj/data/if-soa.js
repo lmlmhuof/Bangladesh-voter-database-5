@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:soa"]={"soakidar":[170487],"soar":[640410,360500]};

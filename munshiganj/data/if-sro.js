@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sro"]={"sromolar":[279375],"srodom":[382800],"srot":[871651,549285],"sron":[886253]};

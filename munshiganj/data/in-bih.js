@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bih"]={"bihon":[245438,151066,11520,85842,192357],"bihong":[283929],"bihari":[335640,261929,763000],"biham":[397270],"bihimota":[417568]};

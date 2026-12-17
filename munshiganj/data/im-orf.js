@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:orf"]={"orful":[83901,61],"orfula":[1115129]};

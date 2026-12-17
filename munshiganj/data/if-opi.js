@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opi"]={"opin":[87730],"opi":[90258,81636,1146992],"opind":[707588],"opindr":[846744,572859],"opinath":[992581],"opis":[1075182]};

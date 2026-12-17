@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lag"]={"lagu":[111328],"lagun":[248162],"lagorosan":[700951]};

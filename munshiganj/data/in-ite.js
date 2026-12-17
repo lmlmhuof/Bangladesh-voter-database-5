@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ite"]={"itekar":[232477,670780],"itehad":[299098],"itesaf":[338986],"itehadul":[645792],"itefa":[698508,35195]};

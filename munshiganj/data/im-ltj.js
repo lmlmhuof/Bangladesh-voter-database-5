@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ltj"]={"ltjot":[617969,85,551950]};
