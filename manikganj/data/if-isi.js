@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isi"]={"isidali":[127855],"isim":[208724,370394,216249],"isin":[534090,624954]};

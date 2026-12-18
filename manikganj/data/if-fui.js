@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fui"]={"fuijudin":[146955,68552,614966]};

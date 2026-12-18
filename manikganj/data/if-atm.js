@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atm"]={"atm":[559300,37,7]};

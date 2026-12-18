@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nut"]={"nute":[177024],"nutfor":[296372,267919],"nutol":[513280],"nutj":[633438],"nutobali":[693368],"nutub":[715370],"nutubali":[715493],"nutup":[750848],"nutu":[768708,108766,194,395316],"nut":[1279262],"nuta":[1290603,4,42],"nutob":[1315204],"nutabula":[1316911]};

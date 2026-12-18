@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mif"]={"mifol":[356309,50,14087],"miful":[476013,253,564834,38107]};

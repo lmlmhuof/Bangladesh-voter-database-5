@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufo"]={"ufoj":[608388,370096,248582],"ufojudin":[882131]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gat"]={"gatu":[671157,535946,34229,74,34,18,483,11341]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ust"]={"ustakar":[53190,6022,227133,436775,11387,15,49],"usta":[175552],"ustagar":[253468],"ustir":[1175610],"ustar":[1177502,67714]};

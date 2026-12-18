@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gja"]={"gjanend":[592433,384330],"gjanon":[709876],"gjanda":[726259],"gjanendr":[906033,1415,171181],"gjandu":[1117127]};

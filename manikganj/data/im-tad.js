@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tad"]={"tadirun":[36790],"tadulima":[960096]};

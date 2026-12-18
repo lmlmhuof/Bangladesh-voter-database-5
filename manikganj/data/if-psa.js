@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:psa"]={"psarudin":[256975],"psa":[800493,73228,198458]};

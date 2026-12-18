@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mse"]={"msed":[267077]};

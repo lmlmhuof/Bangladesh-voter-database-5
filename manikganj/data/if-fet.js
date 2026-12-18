@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fet"]={"fetor":[245808,32977],"fetdaus":[338421],"fetu":[1296541]};

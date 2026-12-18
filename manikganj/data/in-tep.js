@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tep"]={"tepi":[365284,122427]};

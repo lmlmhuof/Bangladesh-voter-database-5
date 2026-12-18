@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:npu"]={"npu":[787899]};

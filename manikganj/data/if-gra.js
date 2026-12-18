@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"grabriyel":[402587],"gram":[707042,351595],"gramanik":[1034018]};

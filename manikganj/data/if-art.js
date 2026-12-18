@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:art"]={"artik":[270754],"art":[526753],"artobali":[565155,2,1]};

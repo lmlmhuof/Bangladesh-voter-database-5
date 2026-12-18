@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lof"]={"lofit":[114199],"lofik":[241518,645984],"lofif":[574261],"lofi":[637178],"lofij":[689893],"lofir":[1026132],"lofa":[1210091]};

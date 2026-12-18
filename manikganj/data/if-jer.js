@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jer"]={"jera":[81472],"jerag":[220705],"jerot":[344090],"jerudin":[400219],"jerat":[437338,241,128663,754522],"jeron":[668828,576],"jerun":[668861],"jer":[1065316],"jerosbor":[1173268],"jeroni":[1179879],"jeran":[1260214]};

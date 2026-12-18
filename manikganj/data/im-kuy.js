@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kuy"]={"kuyopoli":[78396],"kuyadon":[226487],"kuyasa":[559711],"kuyi":[1156296],"kuyad":[1321624]};

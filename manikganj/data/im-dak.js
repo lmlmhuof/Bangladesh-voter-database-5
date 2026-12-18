@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dak"]={"dakesbori":[1822,281473,84831,109046],"dakuya":[154407],"dakela":[200610,345,650,367154],"daker":[367821],"dakilon":[624018,506923],"dakelun":[629467],"dakelon":[706357,2,21,5],"dakoton":[773600],"dakiron":[885201],"dakilun":[1037275,37261]};

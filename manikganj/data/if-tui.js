@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tui"]={"tuina":[120576,2128],"tuij":[995776],"tuifan":[1215777,30462,183,42533]};

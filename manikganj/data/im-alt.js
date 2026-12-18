@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:alt"]={"altn":[970292]};

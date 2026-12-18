@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lon"]={"longit":[50308],"longkesbor":[140465,224881,960991],"lonil":[227396],"lonur":[229995,83060,361413],"loni":[247600,492839],"longkes":[641769],"longokesbor":[749163],"lona":[823198],"longkor":[966590],"lonuar":[1183417],"lonidot":[1255748],"longkosbor":[1326056]};

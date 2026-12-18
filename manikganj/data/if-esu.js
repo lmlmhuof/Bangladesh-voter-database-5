@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esu"]={"esuf":[344208,43],"esub":[390795,12939,67073,621037]};

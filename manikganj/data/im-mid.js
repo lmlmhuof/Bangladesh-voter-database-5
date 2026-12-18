@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mid"]={"miduli":[570573,343033],"midula":[727717],"midul":[1052089,106961],"midha":[1078053],"mida":[1103285],"midu":[1129210]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isj"]={"isjar":[172308],"isjor":[1130226]};

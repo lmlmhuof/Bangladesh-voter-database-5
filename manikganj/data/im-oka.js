@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oka"]={"okaton":[140092,8,8919,125972,477862,30168,478733]};

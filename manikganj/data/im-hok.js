@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hok"]={"hokimon":[120351,482077,472540],"hokojan":[191357],"hoke":[338143],"hokiron":[444041],"hokogohok":[597930],"hokina":[680104],"hokikoton":[966370],"hokiton":[1212300]};

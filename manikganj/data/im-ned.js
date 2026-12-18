@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ned"]={"neda":[468529,180817],"nedaton":[745703]};

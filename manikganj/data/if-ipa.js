@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipa"]={"ipat":[670354],"ipaj":[877462],"ipajudin":[877913,895]};

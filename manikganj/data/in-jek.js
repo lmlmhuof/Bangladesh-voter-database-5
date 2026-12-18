@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jek"]={"jeki":[95918,430857],"jekuyara":[202863],"jeker":[411787,731302],"jekerul":[914569],"jekaton":[1299865]};

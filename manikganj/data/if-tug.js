@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tug"]={"tug":[926051],"tugorul":[1009576,224976]};

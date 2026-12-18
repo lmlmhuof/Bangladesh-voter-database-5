@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dun"]={"duniya":[64341,874946],"dunija":[94837],"duna":[395988],"duniyajadi":[1217216]};

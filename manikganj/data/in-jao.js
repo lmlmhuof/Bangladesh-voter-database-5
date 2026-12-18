@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jao"]={"jaoyad":[24466,171321,41903,7496,20597,4396,15634,452391,164879,110218,45444],"jaoyahiri":[274963],"jaoyadalasif":[308701],"jaoyadul":[787645],"jaoyat":[807289],"jaohari":[857678],"jaosan":[1023520]};

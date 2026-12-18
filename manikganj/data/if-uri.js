@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uri"]={"urisjor":[368306],"urisbor":[368388,6],"uris":[611482],"uria":[724069]};

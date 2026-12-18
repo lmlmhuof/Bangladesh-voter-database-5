@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rul"]={"rul":[236212],"rulamin":[934594],"rulu":[998119]};

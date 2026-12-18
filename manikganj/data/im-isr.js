@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isr"]={"isrofon":[542001],"isratun":[693600,10],"israfon":[853410]};

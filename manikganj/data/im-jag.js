@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jag"]={"jagori":[368473],"jagiron":[630239,112,42781,212734,1688,394317,13997,26909],"jagu":[651394],"jagirun":[888248,111972],"jagali":[990334],"jagonoda":[1105810],"jagon":[1195963],"jagotan":[1250619]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ter"]={"teropon":[253798,872439],"teraban":[369827],"tereja":[429505,241525,12925,588990],"terofon":[582213],"teron":[605131],"teri":[956536,9935]};

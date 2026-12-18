@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:big"]={"biguram":[59714],"bigom":[135513],"bigoram":[281144],"bigon":[956022]};

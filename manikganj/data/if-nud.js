@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nud"]={"nudin":[64328,124498],"nudhu":[101380,850740],"nud":[309895],"nudhon":[366388],"nudapala":[1159169]};

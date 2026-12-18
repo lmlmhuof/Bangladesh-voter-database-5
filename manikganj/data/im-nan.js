@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nan"]={"nandu":[59530],"nanoyara":[67387],"nanduni":[159884,570],"nanoki":[256439,7241],"nani":[257174,15212,435672,223813,172101],"nanojan":[352942],"nanoma":[790154],"nanoproba":[968196],"nanoju":[982925,111],"nandi":[1129075,2,320]};
