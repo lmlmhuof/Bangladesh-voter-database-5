@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jri"]={"jrib":[805420]};

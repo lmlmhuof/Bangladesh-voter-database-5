@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:foh"]={"foholad":[40537],"fohor":[130236],"fohorad":[386233],"fohima":[449582,322269,133232,7631,161161,90547,6281,178901,11720,65005],"fohorohad":[765720],"foheja":[776113],"fohiyaj":[918559],"fohela":[1392366]};

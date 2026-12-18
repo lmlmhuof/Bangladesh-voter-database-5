@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ele"]={"elem":[67247,5604,2517]};

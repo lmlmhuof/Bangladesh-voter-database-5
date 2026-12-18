@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gat"]={"gatiyal":[1402559]};

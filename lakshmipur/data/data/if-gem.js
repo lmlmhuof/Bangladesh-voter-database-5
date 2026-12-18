@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gem"]={"gemosta":[1057956]};

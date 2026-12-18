@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:luj"]={"lujin":[833460,1]};

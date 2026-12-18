@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anj"]={"anjom":[790,1557126],"anjot":[67137,3959,982994,413,27306],"anjon":[124478],"anju":[382731,99123,602209,2085],"anjumiya":[521332],"anjutos":[622379],"anjuyarul":[646479],"anjur":[1095543],"anjura":[1264916],"anjum":[1359876]};

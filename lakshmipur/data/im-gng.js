@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gng"]={"gnga":[646353,288751]};

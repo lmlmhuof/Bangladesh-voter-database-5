@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ad"]={"ad":[545090,584756,220583]};

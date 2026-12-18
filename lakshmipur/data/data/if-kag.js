@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kag"]={"kagondr":[567577],"kagesbor":[1338112]};

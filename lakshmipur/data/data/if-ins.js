@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ins"]={"insopekotor":[193730],"insopektar":[298598],"insu":[854561],"insopektor":[957414]};

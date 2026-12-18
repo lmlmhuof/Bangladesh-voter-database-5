@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tou"]={"touber":[227927],"touba":[321482,389316,594572],"toubar":[699893],"toura":[1247652]};

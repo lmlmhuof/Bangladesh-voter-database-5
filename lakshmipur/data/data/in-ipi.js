@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipi"]={"ipika":[241824,269180],"ipi":[1077554]};

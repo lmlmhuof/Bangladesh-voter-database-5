@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fes"]={"fesani":[307624,1587],"fesiyol":[1346922]};

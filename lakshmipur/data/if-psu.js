@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:psu"]={"psu":[78600,973106,38153]};

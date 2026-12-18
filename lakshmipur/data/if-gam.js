@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gam"]={"gami":[827173],"gamel":[929542,92]};

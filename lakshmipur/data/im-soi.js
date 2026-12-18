@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:soi"]={"soimuna":[20610],"soirot":[65098],"soiya":[212683],"soidi":[218230,2505,893,1764,520,144988,378232,37208,155351],"soila":[313282],"soida":[571945,774739],"soid":[681992],"soiyodi":[899375],"soiyeda":[957857],"soidhoni":[1078553],"soidoni":[1078571],"soidon":[1084631],"soidun":[1186256]};

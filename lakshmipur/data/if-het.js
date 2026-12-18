@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:het"]={"hetayet":[670410],"hetodayet":[975973]};

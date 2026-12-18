@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pag"]={"pagar":[70594,654,241,106,100,1809,166,843],"pagol":[840227]};

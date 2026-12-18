@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dup"]={"dupliket":[104681],"dupi":[1320562,8,16,49,8,125,595],"dupon":[1580818]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ego"]={"egono":[261625]};

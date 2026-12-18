@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ost"]={"ostom":[448002,717],"ost":[1163102]};

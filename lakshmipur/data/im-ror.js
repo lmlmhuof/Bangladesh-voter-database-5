@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ror"]={"roriya":[30017],"ror":[255827],"roroson":[570699],"roruma":[986936],"rorjita":[1320295],"rorokoten":[1367798],"rorani":[1430784]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pag"]={"pagar":[70032,84]};

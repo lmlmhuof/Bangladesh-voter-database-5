@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ate"]={"aterojaman":[53901],"atererojaman":[59364,24],"ateror":[59967,227373,827602],"aterer":[102524,71398,252506,64001,1048598],"aterorojaman":[320738],"ateki":[517326],"ate":[900284],"aterejaman":[1137872],"atek":[1294741],"atekujaman":[1441878]};

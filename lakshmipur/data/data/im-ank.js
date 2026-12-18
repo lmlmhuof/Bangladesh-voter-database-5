@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ank"]={"ankorer":[61609],"ankori":[317159,1219452],"ankas":[1235201],"ankaj":[1237849,82870,5924,32926,35],"ankajer":[1294202,3002,32224],"ankoj":[1294931],"ankajen":[1320096],"ankara":[1326903]};

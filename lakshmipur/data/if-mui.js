@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mui"]={"muin":[246455,64228,836035,388106],"muinudin":[313624,257,1501,23029]};

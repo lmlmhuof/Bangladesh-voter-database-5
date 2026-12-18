@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:beo"]={"beolat":[1496764]};

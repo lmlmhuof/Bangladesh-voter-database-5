@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fap"]={"fapiya":[223717,319134,813252],"fapel":[652190],"fapon":[894042,671750],"fapoti":[1502276]};

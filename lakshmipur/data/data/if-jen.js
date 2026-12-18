@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jen"]={"jendr":[109451],"jenat":[611594],"jentu":[992198,203154],"jenah":[1056723],"jenarul":[1083319],"jeni":[1227968],"jenu":[1241377],"jenabal":[1379157]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iju"]={"ijudin":[356791,704775,135,1430,188,94467]};

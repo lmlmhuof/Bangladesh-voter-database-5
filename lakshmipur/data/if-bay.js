@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bay"]={"bayotun":[77118],"bayet":[274126],"bayojid":[394568,736611],"bayan":[470786],"bayedul":[575137,789497],"bayomohon":[624886],"bayejid":[689238,143356,24602],"bayed":[707095],"bayej":[1021940],"bayat":[1062217],"bayati":[1074087],"bayok":[1568079]};

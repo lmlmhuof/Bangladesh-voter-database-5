@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:got"]={"gothu":[844093],"goti":[1347236,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pu"]={"pu":[90215,1340339]};

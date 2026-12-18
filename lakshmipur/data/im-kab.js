@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kab"]={"kabutir":[217003],"kabeya":[265714],"kabita":[352122],"kaberi":[590019,839219,796],"kabeja":[590134],"kaber":[636620,513306,182735],"kabeda":[751869],"kabaner":[801306],"kabiri":[953999,7,511],"kabina":[1095492],"kaben":[1145885],"kaberun":[1330648]};

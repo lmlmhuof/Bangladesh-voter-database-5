@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gro"]={"grorindr":[91879],"grod":[667191],"gropt":[852140]};

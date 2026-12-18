@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lom"]={"lomoman":[90757,383827],"loman":[459797,810306],"lomi":[813352,177905]};

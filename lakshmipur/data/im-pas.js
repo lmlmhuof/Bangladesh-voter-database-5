@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pas"]={"pasoputer":[45174],"pas":[79585,8330],"pasu":[82432],"paspiya":[83310],"pasida":[463307,87221],"paseda":[556027,124,874,1071312],"pasira":[557915],"pasorin":[672188,1077,363],"pasoyara":[1026507],"pasokuri":[1109456,18,100]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:odi"]={"odiyari":[322517],"odin":[505655],"odi":[530677],"odio":[539257],"odir":[582865,256764],"odiyal":[809713,185365],"oditor":[830945],"odid":[938551],"odiur":[1237807],"odiul":[1357803]};

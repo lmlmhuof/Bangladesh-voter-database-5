@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:or"]={"or":[832711,96249]};

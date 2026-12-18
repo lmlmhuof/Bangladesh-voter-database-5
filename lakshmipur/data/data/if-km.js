@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:km"]={"km":[706579,673518]};

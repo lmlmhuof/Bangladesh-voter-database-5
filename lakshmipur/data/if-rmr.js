@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rmr"]={"rmrit":[1251619]};

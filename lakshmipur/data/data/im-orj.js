@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:orj"]={"orjina":[706663],"orjuli":[895313],"orjona":[1146882,425406],"orjuna":[1480207],"orjoma":[1572680]};

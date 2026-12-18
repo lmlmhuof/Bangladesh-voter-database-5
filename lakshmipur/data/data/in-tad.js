@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tad"]={"tadoris":[384711],"tadomir":[403147],"tadul":[1331228]};

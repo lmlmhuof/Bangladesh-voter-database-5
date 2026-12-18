@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ans"]={"ansor":[644951,420733,6,487347],"ansot":[1182916]};

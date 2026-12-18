@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ife"]={"ifem":[338044,134135,165737,5605,54541,127065,141676,237593],"ifemokolesur":[638570],"ifef":[656725],"ifesali":[1440041]};
